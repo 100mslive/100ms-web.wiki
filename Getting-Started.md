@@ -1,0 +1,54 @@
+In this section we will setup our app and run it.
+
+# Table of Contents
+* [Prerequisites](#prerequisites)
+* [Cloning the repo](#cloning-the-repo)
+* [Setting environment variables](#setting-environment-variables)
+* [Getting the token generation endpoint](#getting-the-token-generation-endpoint)
+
+## Prerequisites
+
+You will need [Node.js](https://nodejs.org) version v12.13.0 or greater installed on your system.
+
+## Cloning the repo
+
+Get the code by cloning this repo using [git](https://git-scm.com/).
+
+```bash
+git clone git@github.com:100mslive/100ms-web-v2.git
+```
+
+Once cloned, open a terminal in the project directory, and install dependencies with:
+
+```bash
+cd 100ms-web-v2
+yarn install
+```
+
+## Cloning the repo
+Environment variables let you customize the app and set important things like token generation endpoint([see below](#getting-the-token-generation-endpoint)). We have a example.env as a template to help you get started with.You can add remove stuff to it as per your needs. To begin with, create a new file `.env` and copy the values from `example.env`
+
+```bash
+cp example.env .env
+```
+
+### Getting the token generation endpoint
+
+Get your token endpoint from the [Developer section of 100ms' Dashboard](https://dashboard.100ms.live/developer)
+![download](https://user-images.githubusercontent.com/11087313/140727818-43cd8be4-b3bf-4b34-9921-a77f9a1b819d.png)
+Update the `REACT_APP_TOKEN_GENERATION_ENDPOINT` in `.env` file with the above token endpoint value (eg. `https://prod-in.100ms.live/hmsapi/example.app.100ms.live/`)
+
+### Run the app
+Then start the app with:
+
+```bash
+yarn start
+```
+
+
+The app now should be running at [https://localhost:3000/](https://localhost:3000/). You should see a warm 404 Error welcoming you.
+
+| :bulb:        |  404 Error              |
+|---------------|:------------------------|
+
+Please ignore the 404 message, you need to join the right URL of the room. [Next section]() describe how to create a room and form the correct URL
