@@ -25,7 +25,7 @@ cd 100ms-web-v2
 yarn install
 ```
 
-## Cloning the repo
+## Setting environment variables
 Environment variables let you customize the app and set important things like token generation endpoint([see below](#getting-the-token-generation-endpoint)). We have a example.env as a template to help you get started with.You can add remove stuff to it as per your needs. To begin with, create a new file `.env` and copy the values from `example.env`
 
 ```bash
