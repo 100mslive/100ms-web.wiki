@@ -44,4 +44,10 @@ ___
 
 If you are interested in Netlify's CI/CD or just want to learn more about deploying to Netlify, please check their docs [here](https://docs.netlify.com/site-deploys/create-deploys/)
 
+### Vercel
+ <<TODO:>>
+
+
+### Webserver(Nginx/Apache etc.)
+<<TODO:>>
  
