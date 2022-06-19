@@ -1,3 +1,9 @@
+___
+
+### ⚠️This wiki is still under construction. Some information might be incomplete. Please do not use this as reference at the moment.
+
+___
+
 In this section we will setup our app and run it.
 
 # Table of Contents
