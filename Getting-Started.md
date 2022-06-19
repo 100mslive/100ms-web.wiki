@@ -14,8 +14,12 @@ In this section we will setup our app and run it.
 
 ## Prerequisites
 
-You will need [Node.js](https://nodejs.org) version v12.13.0 or greater installed on your system.
+100ms-web is a react application and need the following to setup the app up and running on your development environment. You will need
 
+* [Node.js](https://nodejs.org) version v12.13.0 or greater installed on your system.
+* [yarn](https://yarnpkg.com/)
+
+There are other dependencies like webpack but these are installed automatically when we do `yarn install`
 ## Cloning the repo
 
 Get the code by cloning this repo using [git](https://git-scm.com/).
