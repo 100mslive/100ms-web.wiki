@@ -4,6 +4,11 @@
   <img src="https://github.com/100mslive/100ms-ios-sdk/blob/main/100ms.svg" title="100ms logo" float=center height=256>
 </p>
 
+___
+
+### ⚠️This wiki is still under construction. Some information might be incomplete. Please do not use this as reference at the moment.
+
+___
 
 # 100ms 2.0 Sample React App
 
