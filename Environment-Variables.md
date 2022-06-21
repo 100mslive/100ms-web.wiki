@@ -7,7 +7,8 @@ ___
 100ms-web uses environment variables to customize the app. Below list contains all the environment variable and their meaning. Environment variables must be set in .env file in the project root. (See [Setting environment variables](https://github.com/100mslive/100ms-web/wiki/Getting-Started#setting-environment-variables)
 
 ---
-⚠️  Note: if you change your environment variables, your webapp must be restarted using `yarn start`. Otherwise, the changes won't take effect. Similarly, you might want to redeploy your app when using services like Vercel for environment variables to take effect.
+⚠️  Note: 
+if you change your environment variables, your webapp must be restarted using `yarn start`. Otherwise, the changes won't take effect. Similarly, you might want to redeploy your app when using services like Vercel for environment variables to take effect.
 ---
 
 # Table of contents
