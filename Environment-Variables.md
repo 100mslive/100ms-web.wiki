@@ -8,6 +8,7 @@ ___
 
 ---
 ⚠️  Note: 
+
 if you change your environment variables, your webapp must be restarted using `yarn start`. Otherwise, the changes won't take effect. Similarly, you might want to redeploy your app when using services like Vercel for environment variables to take effect.
 ---
 
