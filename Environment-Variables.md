@@ -15,15 +15,24 @@ ___
 
 # Table of contents
 * [Configure UI layout](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#configure-ui-layout)
+  - [REACT_APP_SHOW_CHAT]()
+  - [REACT_APP_SHOW_SCREENSHARE]()
   - [REACT_APP_POLICY_CONFIG](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#react_app_policy_config)
 * [Tile Aspect Ratio](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#tile-aspect-ratio)
   - [REACT_APP_TILE_SHAPE](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#react_app_tile_shape)
 * [Appearance](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#appearance)
   - [REACT_APP_THEME](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#react_app_theme)
   - [REACT_APP_COLOR](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#react_app_color)
+  - [REACT_APP_FONT]()
 * [Watch party](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#watch-party)
 
 ## Configure UI layout
+### `REACT_APP_SHOW_CHAT`
+Whether we want to enable chat
+
+### `REACT_APP_SHOW_SCREENSHARE`
+Whether we want to show screenshare button
+
 ### `REACT_APP_POLICY_CONFIG`
 Depending on the value of `REACT_APP_POLICY_CONFIG` in .env, you can customize which roles should be displayed in center stage and which roles should be display in side pane.
 
@@ -68,6 +77,9 @@ const envPolicyConfig = JSON.parse(process.env.REACT_APP_POLICY_CONFIG || "{}");
 
 ### `REACT_APP_COLOR`
 You can give a hex code the color will be used fo buttons, border audio level and such.
+
+### `REACT_APP_FONT`
+You can give a font name to be used within the app. The font must be imported in your styling for it to work.
 
 ## Watch party
 ### Playlist Tracks - `REACT_APP_AUDIO_PLAYLIST`, `REACT_APP_VIDEO_PLAYLIST`
