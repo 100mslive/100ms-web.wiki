@@ -1,3 +1,9 @@
+___
+
+### ⚠️ This wiki is still under construction. Some information might be incomplete. Please do not use this as reference at the moment.
+
+___
+
 100ms-web uses environment variables to customize the app. Below list contains all the environment variable and their meaning.
 
 # Table of contents
