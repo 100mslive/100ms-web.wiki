@@ -4,7 +4,7 @@ ___
 
 ___
 
-100ms-web uses environment variables to customize the app. Below list contains all the environment variable and their meaning. Environment variables must be set in .env file in the project root. (See [Setting environment variables](https://github.com/100mslive/100ms-web/wiki/Getting-Started#setting-environment-variables)
+100ms-web uses environment variables to customize the app. Below list contains all the environment variable and their meaning. Environment variables must be set in .env file in the project root. See [Setting environment variables](https://github.com/100mslive/100ms-web/wiki/Getting-Started#setting-environment-variables)
 
 ---
 
@@ -14,9 +14,13 @@ ___
 ---
 
 # Table of contents
+* [Mandatory variables]()
+  - [REACT_APP_TOKEN_GENERATION_ENDPOINT]()
+  - [REACT_APP_ENV]()
 * [Configure UI layout](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#configure-ui-layout)
   - [REACT_APP_SHOW_CHAT]()
   - [REACT_APP_SHOW_SCREENSHARE]()
+  - [REACT_APP_VIDEO_AVATAR]()
   - [REACT_APP_POLICY_CONFIG](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#react_app_policy_config)
 * [Tile Aspect Ratio](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#tile-aspect-ratio)
   - [REACT_APP_TILE_SHAPE](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#react_app_tile_shape)
@@ -26,12 +30,21 @@ ___
   - [REACT_APP_FONT]()
 * [Watch party](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#watch-party)
 
+## Mandatory variables
+### `REACT_APP_TOKEN_GENERATION_ENDPOINT`
+this is needed for getting app token. See [Setting environment variable](https://github.com/100mslive/100ms-web/wiki/Getting-Started#setting-environment-variables)
+### `REACT_APP_ENV`
+tells the webapp which endpoint to connect. (e.g) 'prod'.
+
 ## Configure UI layout
 ### `REACT_APP_SHOW_CHAT`
-Whether we want to enable chat
+set to `true` if we want to enable chat
 
 ### `REACT_APP_SHOW_SCREENSHARE`
-Whether we want to show screenshare button
+set to `true` if we want to show "screenshare" button
+
+### `REACT_APP_VIDEO_AVATAR`
+set to `true` if we want to show avatar on video tiles.
 
 ### `REACT_APP_POLICY_CONFIG`
 Depending on the value of `REACT_APP_POLICY_CONFIG` in .env, you can customize which roles should be displayed in center stage and which roles should be display in side pane.
