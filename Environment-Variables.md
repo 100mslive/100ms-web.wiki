@@ -1,14 +1,14 @@
 100ms-web uses environment variables to customize the app. Below list contains all the environment variable and their meaning.
 
 # Table of contents
-* [Configure UI layout]()
-  - [REACT_APP_POLICY_CONFIG]()
-* [Tile Aspect Ratio]()
-  - [REACT_APP_TILE_SHAPE]()
-* [Appearance]()
-  - [REACT_APP_THEME]()
-  - [REACT_APP_COLOR]()
-* [Watch party]()
+* [Configure UI layout](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#configure-ui-layout)
+  - [REACT_APP_POLICY_CONFIG](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#react_app_policy_config)
+* [Tile Aspect Ratio](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#tile-aspect-ratio)
+  - [REACT_APP_TILE_SHAPE](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#react_app_tile_shape)
+* [Appearance](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#appearance)
+  - [REACT_APP_THEME](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#react_app_theme)
+  - [REACT_APP_COLOR](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#react_app_color)
+* [Watch party](https://github.com/100mslive/100ms-web/wiki/Environment-Variables#watch-party)
 
 ## Configure UI layout
 ### `REACT_APP_POLICY_CONFIG`
