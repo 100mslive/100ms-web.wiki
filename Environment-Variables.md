@@ -9,7 +9,9 @@ ___
 ---
 
 ### ⚠️  Note: 
-if you change your environment variables, your webapp must be restarted using `yarn start`. Otherwise, the changes won't take effect. Similarly, you might want to redeploy your app when using services like Vercel for environment variables to take effect.
+* if you change your environment variables, your webapp must be restarted using `yarn start`. Otherwise, the changes won't take effect. Similarly, you might want to redeploy your app when using services like Vercel for new/updated environment variables to take effect.
+
+* The above method of setting the environment variableis for your local development. Depending on what service/method you use for deployment (i.e) Netlify,Vercel,Nginx etc, setting up environment variables may be similar or different. See [Building and deployment]() for specific instructions or instructions provided by specific providers.
 
 ---
 
