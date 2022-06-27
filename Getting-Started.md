@@ -34,7 +34,17 @@ Once cloned, open a terminal in the project directory, and install dependencies 
 cd 100ms-web-v2
 yarn install
 ```
+or
 
+```bash
+cd 100ms-web-v2
+npm install
+```
+---
+
+Note: `npm install` might fail because some of our dependency libraries haven't updated their peer dependencies to React 18. This should automatically get fixed when the respective authors update their libraries. Until then, either use `yarn install` or use ` npm install --legacy-peer-deps` 
+
+---
 ## Setting environment variables
 Environment variables let you customize the app and set important things like token generation endpoint([see below](#getting-the-token-generation-endpoint)). We have a example.env as a template to help you get started with.You can add remove stuff to it as per your needs. To begin with, create a new file `.env` and copy the values from `example.env`
 
