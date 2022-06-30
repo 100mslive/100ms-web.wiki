@@ -42,7 +42,7 @@ npm install
 ```
 ---
 
-### Note: 
+### Note(ERR! unable to resolve dependency tree error): 
 `npm install` might fail because some of our dependency libraries haven't updated their peer dependencies to React 18. This should automatically get fixed when the respective authors update their libraries. Until then, either use `yarn install` or use ` npm install --legacy-peer-deps` 
 
 ---
