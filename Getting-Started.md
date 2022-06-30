@@ -42,7 +42,8 @@ npm install
 ```
 ---
 
-Note: `npm install` might fail because some of our dependency libraries haven't updated their peer dependencies to React 18. This should automatically get fixed when the respective authors update their libraries. Until then, either use `yarn install` or use ` npm install --legacy-peer-deps` 
+### Note: 
+`npm install` might fail because some of our dependency libraries haven't updated their peer dependencies to React 18. This should automatically get fixed when the respective authors update their libraries. Until then, either use `yarn install` or use ` npm install --legacy-peer-deps` 
 
 ---
 ## Setting environment variables
