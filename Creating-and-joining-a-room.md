@@ -1,9 +1,3 @@
-___
-
-### ⚠️This wiki is still under construction. Some information might be incomplete. Please do not use this as reference at the moment.
-
-___
-
 # Table of Contents
 * [Create a room](#create-a-room)
 * [Join the room](#join-the-room)
