@@ -1,9 +1,3 @@
-___
-
-### ⚠️ This wiki is still under construction. Some information might be incomplete. Please do not use this as reference at the moment.
-
-___
-
 100ms-web uses environment variables to customize the app. Below list contains all the environment variable and their meaning. Environment variables must be set in .env file in the project root. See [Setting environment variables](https://github.com/100mslive/100ms-web/wiki/Getting-Started#setting-environment-variables)
 
 ---
