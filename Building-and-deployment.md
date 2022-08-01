@@ -1,8 +1,3 @@
-___
-
-
-# Table of contents
-
 ## Building the app
 100ms-web app is just like any react application. To build the app, just run
 
@@ -18,7 +13,7 @@ webpack 5.70.0 compiled successfully in 22546 ms
 
 ```
 
-all the files that got built in the above step are in the `build/` directory. This is all we need to deploy. The files are just plain HTML/CSS/JS and could be deployed in many different ways. We discuss most famous ones below.
+all the files that got built in the above step are in the `build/` directory. This is all we need to deploy. The files are just plain HTML/CSS/JS and could be deployed in many different ways. We discuss some popular ones below.
 
 ## Deploying the code
 ### Netlify
