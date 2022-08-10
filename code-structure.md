@@ -43,7 +43,7 @@ This section explains the project structure and discusses a bit about how we hav
 ```
 
 ## Details
-
+This section explains each directory briefly.
 ### Common
  Contains some commonly used util functions, hooks and list all the constants used by the application.
 
@@ -84,5 +84,5 @@ This section explains the project structure and discusses a bit about how we hav
  * Transcription
  * whiteboard
 
-### services                                                                                 |
+### services                                                                            |
  Contains few services like feature flags and token handling.
