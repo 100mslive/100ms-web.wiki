@@ -84,5 +84,5 @@ This section explains each directory briefly.
  * Transcription
  * whiteboard
 
-### services                                                                            |
+### services
  Contains few services like feature flags and token handling.
