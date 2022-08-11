@@ -1,3 +1,12 @@
+# Table of Contents
+ * [Build the app]()
+ * [Deploying the code]()
+   - [Netlify]()
+   - [AWS]()
+   - [Vercel]()
+   - [Web server]()
+   - [Docker]()
+
 ## Building the app
 100ms-web app is just like any react application. To build the app, just run
 
@@ -56,15 +65,19 @@ You can follow the below detailed tutorial on how to setup S3 bucket and setup c
 Credit: [Sanjeev Thiyagarajan](https://www.youtube.com/c/SanjeevThiyagarajan)
 
 ### Vercel
- Deploying to Vercel is pretty much straightforward similar to Netlify. You can start with a [New Vercel app](https://vercel.com/new)
+ Deploying to Vercel is pretty much straightforward similar to Netlify. You can start with a [New Vercel app](https://vercel.com/new).
 In that page, import your repository from git, Click next
 <IMAGE 1 GOES HERE>
 
 in the next page, select Framework preset as Create React App and then add any extra build settings you want to add. Make sure to add the environment variables for the app below that. For more details See [Environment Variables](https://github.com/100mslive/100ms-web/wiki/Environment-Variables)
+
 <IMAGE 2 GOES HERE>
+
 ---
 #### Note:
+
 You can change the environment variables any time later in the settings page of your project dashboard. Every time you change a variable, add/remove a variable, you have to rebuild and make a new deployment for the environment variables to take effect. This is a mandatory step and must be done.
+
 ---
 
 Now click deploy. Wait for the project to be deployed. Once it's successful, you should see a screen like this
