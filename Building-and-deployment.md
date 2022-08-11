@@ -1,11 +1,11 @@
 # Table of Contents
- * [Build the app]()
- * [Deploying the code]()
-   - [Netlify]()
-   - [AWS]()
-   - [Vercel]()
-   - [Web server]()
-   - [Docker]()
+ * [Build the app](https://github.com/100mslive/100ms-web/wiki/Building-and-deployment#building-the-app)
+ * [Deploying the code](https://github.com/100mslive/100ms-web/wiki/Building-and-deployment#deploying-the-code)
+   - [Netlify](https://github.com/100mslive/100ms-web/wiki/Building-and-deployment#deploying-the-code)
+   - [AWS](https://github.com/100mslive/100ms-web/wiki/Building-and-deployment#aws)
+   - [Vercel](https://github.com/100mslive/100ms-web/wiki/Building-and-deployment#aws)
+   - [Web server](#)
+   - [Docker](#)
 
 ## Building the app
 100ms-web app is just like any react application. To build the app, just run
