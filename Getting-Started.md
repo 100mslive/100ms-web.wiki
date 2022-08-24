@@ -73,4 +73,4 @@ The app now should be running at [https://localhost:3000/](https://localhost:300
 | :bulb:        |  404 Error              |
 |---------------|:------------------------|
 
-Please ignore the 404 message, you need to join the right URL of the room. [Next section]() describe how to create a room and form the correct URL
+Please ignore the 404 message, you need to join the right URL of the room. [Next section](https://github.com/100mslive/100ms-web/wiki/Creating-and-joining-a-room) describe how to create a room and form the correct URL
