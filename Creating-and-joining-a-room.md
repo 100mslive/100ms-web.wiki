@@ -19,3 +19,9 @@ Visit the URL : https://localhost:3000/meeting/<room_id>/< role > to join the ro
 Use any name & Click on join.
 
 Moving on, lets go ahead and [customize our app](https://github.com/100mslive/100ms-web/wiki/Customizing-your-app)
+
+---
+|||
+|---|---|
+|Next Section| [Customizing your App](https://github.com/100mslive/100ms-web/wiki/Customizing-your-app)|
+|Previous Section| [Getting Started](https://github.com/100mslive/100ms-web/wiki/Getting-Started)|
