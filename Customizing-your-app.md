@@ -59,3 +59,9 @@ is only for file formats which are supported by the native audio and video eleme
 
 `REACT_APP_AUDIO_PLAYLIST` - a list of audio tracks which can be played by a person in the room for everyone
 `REACT_APP_VIDEO_PLAYLIST` - a list of video tracks which can be played by a person in the room for everyone
+
+---
+|||
+|---|---|
+|Next Section| [Building and Deployment](https://github.com/100mslive/100ms-web/wiki/Building-and-deployment)|
+|Previous Section| [Creating and Joining the Room](https://github.com/100mslive/100ms-web/wiki/Creating-and-joining-a-room)|
