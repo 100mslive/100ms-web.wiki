@@ -68,9 +68,10 @@ yarn start
 ```
 
 
-The app now should be running at [https://localhost:3000/](https://localhost:3000/). You should see a warm 404 Error welcoming you.
+The app now should be running at [https://localhost:3000/](https://localhost:3000/). You should see a Welcome message saying "Almost There!". Follow the instructions on the page to create a new room. You could also visit the [Next section](https://github.com/100mslive/100ms-web/wiki/Creating-and-joining-a-room) to see how to create a room
 
-| :bulb:        |  404 Error              |
-|---------------|:------------------------|
-
-Please ignore the 404 message, you need to join the right URL of the room. [Next section](https://github.com/100mslive/100ms-web/wiki/Creating-and-joining-a-room) describe how to create a room and form the correct URL
+---
+|||
+|---|---|
+|Next Section| [Creating and Joining the Room](https://github.com/100mslive/100ms-web/wiki/Creating-and-joining-a-room)|
+|Previous Section| [Home](https://github.com/100mslive/100ms-web/wiki)|
