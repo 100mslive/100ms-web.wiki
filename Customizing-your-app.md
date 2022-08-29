@@ -66,5 +66,5 @@ That's it for the basics. You could continue to [Build and deploy your app](http
 ---
 |||
 |---|---|
-|Next Section| [Building and Deployment](https://github.com/100mslive/100ms-web/wiki/Building-and-deployment)|
+|Next Section| [Building and Deployment](https://github.com/100mslive/100ms-web/wiki/Building-and-deployment), [Further Reading](https://github.com/100mslive/100ms-web/wiki/Further-reading)|
 |Previous Section| [Creating and Joining the Room](https://github.com/100mslive/100ms-web/wiki/Creating-and-joining-a-room)|
