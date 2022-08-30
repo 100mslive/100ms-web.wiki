@@ -50,3 +50,21 @@ or
 ```bash
 npm install
 ```
+
+once done, you would see something similar to this
+
+```bash
+Done in 64.31s.
+ragzzy@9166:~/100ms/100ms-web$
+```
+
+then, build the project using
+```bash
+yarn build
+```
+or 
+```bash
+npm run build
+```
+
+once the above command executes successfully, you should see a new `build` directory created. This directory contains all the files we need to deploy our app.
