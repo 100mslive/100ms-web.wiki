@@ -27,7 +27,7 @@ all the files that got built in the above step are in the `build/` directory. Th
    - [Netlify](https://github.com/100mslive/100ms-web/wiki/Deployment:-Netlify)
    - [AWS](https://github.com/100mslive/100ms-web/wiki/Deployment:-AWS)
    - [Vercel](https://github.com/100mslive/100ms-web/wiki/Deployment:-Vercel)
-   - [Web server](#)
-   - [Docker](#)
+   - [Web server](https://github.com/100mslive/100ms-web/wiki/Deployment:-Web-Server)
+   - [Docker](https://github.com/100mslive/100ms-web/wiki/Deployment:-Docker)
 
 
