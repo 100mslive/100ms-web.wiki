@@ -23,3 +23,30 @@ For the sake of this wiki, we are just using the default 100ms-web repo hosted i
 ```bash 
 git clone https://github.com/100mslive/100ms-web.git 
 ```
+
+you should see something like this
+```bash
+Cloning into '100ms-web'...
+remote: Enumerating objects: 11149, done.
+remote: Counting objects: 100% (11149/11149), done.
+remote: Compressing objects: 100% (2994/2994), done.
+remote: Total 11149 (delta 8119), reused 11078 (delta 8075), pack-reused 0
+Receiving objects: 100% (11149/11149), 20.17 MiB | 14.05 MiB/s, done.
+Resolving deltas: 100% (8119/8119), done.
+```
+
+once done, move into that folder
+
+```bash
+cd 100ms-web/
+```
+
+install the dependencies with
+```bash
+yarn install
+```
+or 
+
+```bash
+npm install
+```
