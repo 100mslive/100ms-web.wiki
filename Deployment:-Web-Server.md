@@ -136,18 +136,18 @@ Once all of this is done, your webapp should be accessible in mysuperawesomesite
 
 
 ## Troubleshooting
-Here are a few common issues you could face with If your problem is not here or if the solution didn't work for you, please reach out to us on discord.
+Here are a few common issues you could face with. If your problem is not here or if the solution didn't work for you, please reach out to us on discord.
 
 #### npm/yarn issues
 If you had issues running `npm install` or `yarn install`, try to delete your `node-modules` directory and `package-lock.json`(or `yarn.lock`) and try again.
 
 #### Bash issues
 ##### Permission Denied  
-When you get Permission Denied error when executing any commands, make sure you have `sudo` access and try with `sudo`
+If you get Permission Denied error when executing any commands, make sure you have `sudo` access and try with `sudo`
 
 #### Nginx Issues
 ##### 500 internal Server error
 This is most likely an erroneous configuration or typo in nginx config. Check if you have followed everything correctly in [Setting up Nginx](https://github.com/100mslive/100ms-web/wiki/Deployment%3A-Web-Server/_edit#setting-up-nginx)
 
 ##### 403 Forbidden
-This sometimes can happen when nginx don't have proper access to the static files' folder(in our case var/www/100ms-web) try to see if you got the permissions right.
+This sometimes can happen when nginx don't have proper access to the static files' folder(in our case `var/www/100ms-web`) try to see if you got the permissions right.
