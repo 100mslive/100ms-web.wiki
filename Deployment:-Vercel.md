@@ -2,7 +2,8 @@
 # Vercel
  Deploying to Vercel is pretty much straightforward similar to Netlify. You can start with a [New Vercel app](https://vercel.com/new).
 In that page, import your repository from git, Click next
-<IMAGE 1 GOES HERE>
+
+![vercel_wiki_0](http://100ms-wiki-assests.s3-website.ap-south-1.amazonaws.com/wiki_vercel_0.png)
 
 in the next page, select Framework preset as Create React App and then add any extra build settings you want to add. Make sure to add the environment variables for the app below that. For more details See [Environment Variables](https://github.com/100mslive/100ms-web/wiki/Environment-Variables)
 
