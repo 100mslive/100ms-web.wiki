@@ -1,12 +1,14 @@
 # Docker
 
 ## Building the app container
-The 100ms-web repository has a docker file already ready to use. Assuming you have docker installed, move to the root folder of the project where the `dockerfile` and `package.json` are located. Then just run
+The 100ms-web repository has a docker file already ready to use. Assuming you have docker installed, move to the root folder of the project where the `Dockerfile` and `package.json` are located. Then just run
 
 ```bash
 docker build -t 100ms-web . 
 ```
 the -t flag tags our image. Think of this simply as a human-readable name for the final image. Since we named the image '100ms-web', we can refer to that image when we run a container.
+
+the `.` after the name tells docker that the `Dockerfile` is located in the current directory.
 
 
 ## Starting the app container
