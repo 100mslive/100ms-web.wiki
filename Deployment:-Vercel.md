@@ -1,4 +1,3 @@
-### NOTE: ⚠️  Page under construction. Information provided here may be incomplete. Please contact us on discord for more information.
 # Vercel
  Deploying to Vercel is pretty much straightforward similar to Netlify. You can start with a [New Vercel app](https://vercel.com/new).
 In that page, import your repository from git, Click next
