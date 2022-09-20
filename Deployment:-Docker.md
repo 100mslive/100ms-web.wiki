@@ -1,8 +1,9 @@
 # Docker
 
 # Table of Contents
-- [Building for development]()
-- [Building for production]()
+- [Building for development](#building-for-development)
+- [Building for production](#building-for-production)
+- [Customizing your production build](#customizing-your-production-build) 
 
 There are two docker setups that come out of the box with the app. one for development and another for production. The development is handled by `Dockerfile.dev` and production is handled by `docker-compose.yml` and `Dockerfile`. This wiki assumes you have docker already installed.
 
