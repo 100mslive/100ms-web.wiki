@@ -1,17 +1,24 @@
 # Docker
 
-## Building the app container
-The 100ms-web repository has a docker file already ready to use. Assuming you have docker installed, move to the root folder of the project where the `Dockerfile` and `package.json` are located. Then just run
+# Table of Contents
+- Building for development
+- Building for production
+
+There are two docker setups that come out of the box with the app. one for development and another for production. The development is handled by `Dockerfile.dev` and production is handled by `docker-compose.yml` and `Dockerfile`. This wiki assumes you have docker already installed.
+
+### Building for development
+
+move to the root folder of the project where the `Dockerfile.dev` and `package.json` are located. Then just run
 
 ```bash
-docker build -t 100ms-web . 
+docker build -f Dockerfile.dev -t 100ms-web .
 ```
+the -f flag tells us to use the `Dockerfile.dev` instead of the default `Dockerfile`. This is mandatory and not using `-f` will make docker build using the production docker file.
+
 the -t flag tags our image. Think of this simply as a human-readable name for the final image. Since we named the image '100ms-web', we can refer to that image when we run a container.
 
-the `.` after the name tells docker that the `Dockerfile` is located in the current directory.
+the `.` after the name tells docker that the `Dockerfile.dev` is located in the current directory.
 
-
-## Starting the app container
 
 once the build is done, just start the container with 
 
@@ -23,3 +30,6 @@ Note we use `8080:8080` here because we used the port 8080 and exposed the inter
 
 
 That's it. Your app is ready. You can visit the app at [http://locahost:8080](http://locahost:8080)
+
+
+## Building for production
