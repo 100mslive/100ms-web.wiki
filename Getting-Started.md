@@ -19,19 +19,19 @@ There are other dependencies like webpack but these are installed automatically 
 Get the code by cloning this repo using [git](https://git-scm.com/).
 
 ```bash
-git clone git@github.com:100mslive/100ms-web-v2.git
+git clone git@github.com:100mslive/100ms-web.git
 ```
 
 Once cloned, open a terminal in the project directory, and install dependencies with:
 
 ```bash
-cd 100ms-web-v2
+cd 100ms-web
 yarn install
 ```
 or
 
 ```bash
-cd 100ms-web-v2
+cd 100ms-web
 npm install
 ```
 ---
