@@ -14,7 +14,7 @@ In this section we will setup our app and run it.
 * [yarn](https://yarnpkg.com/)
 
 ---
-## Note(npm users only)
+## Note (npm users only)
 
 #### if you are using `npm`, it is a hard dependency to use node `v16.7.0` (npm `v7.20.0`) because of some peer-dependency [issues](#noteerr-unable-to-resolve-dependency-tree-error)
 ---
