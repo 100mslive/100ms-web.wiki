@@ -12,7 +12,7 @@ Create room from [100ms Dashboard](https://dashboard.100ms.live/create-room) & g
 
 *Before running the app locally make sure you update the environment file (.env) with the respective REACT_APP_TOKEN_GENERATION_ENDPOINT, the token endpoint will be present in the [developer section](https://dashboard.100ms.live/developer) on the dashboard.
 
-Visit the URL : https://localhost:3000/meeting/<room_id>/< role > to join the room
+Visit the URL : `http://localhost:3000/meeting/<room_id>/<role>` to join the room
 
 ![image](https://user-images.githubusercontent.com/5078656/119534649-c60da000-bda4-11eb-9847-f283e2daa06f.png)
 
