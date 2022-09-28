@@ -13,7 +13,7 @@ then in **Configure Project** section, select **Framework preset** as **Create R
 ![vercel_wiki_2](https://wiki-assets.100ms.live/wiki_vercel_2.png)
 
 ---
-#### Note:
+### Note:
 
 You can change the environment variables any time later in the settings page of your project dashboard. Every time you change a variable, add/remove a variable, you have to rebuild and make a new deployment for the environment variables to take effect. This is a mandatory step and must be done.
 
