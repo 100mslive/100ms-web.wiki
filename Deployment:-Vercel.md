@@ -2,7 +2,7 @@
  Deploying to Vercel is pretty much straightforward similar to Netlify. You can start with a [New Vercel app](https://vercel.com/new).
 In that page, import your repository from git, Click next
 
-![vercel_wiki_0](https://wiki-assets.100ms.live/wiki_vercel_0.png)
+![vercel_wiki_0](https://wiki-assets.100ms.live/wiki_0.png)
 
 in the next page, Create a team first
 
