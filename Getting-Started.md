@@ -10,7 +10,7 @@ In this section we will setup our app and run it.
 
 100ms-web is a react application and need the following to setup the app up and running on your development environment. You will need
 
-* [Node.js](https://nodejs.org) version v12.13.0 or greater installed on your system.
+* [Node.js](https://nodejs.org) version v16.7.0 or greater installed on your system.
 * [yarn](https://yarnpkg.com/)
 
 ---
