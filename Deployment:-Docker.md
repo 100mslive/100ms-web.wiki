@@ -5,7 +5,7 @@
 - [Building for production](#building-for-production)
 - [Customizing your production build](#customizing-your-production-build) 
 
-There are two docker setups that come out of the box with the app. one for development and another for production. The development is handled by `Dockerfile.dev`, and production is handled by `Dockerfile`. Docker compose is also set up (through `docker-compose.yml` file) to run the production container. This wiki assumes you have docker already installed.
+There are two docker setups that come out of the box with the app. one for development and another for production. The development is handled by `Dockerfile.dev`, and production is handled by `Dockerfile`. Docker Compose is also set up (through `docker-compose.yml` file) to run the production container. This wiki assumes you have docker already installed.
 
 ### Building for development
 
