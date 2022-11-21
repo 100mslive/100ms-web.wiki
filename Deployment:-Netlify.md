@@ -13,10 +13,9 @@ If you want to directly upload your files, Netlify provides a very easy drag & d
 (Video)](https://youtu.be/etZ9HSUoTPU)
 
 ___
-
 #### Note: 
 
-We recommend using git in general if you are planning to use this code for production. Only use Direct method if you want to quickly test something or do some proof-of-concept.
+We recommend using Git in general if you are planning to use this code for production. Only use the direct method if you want to quickly test something or do some proof-of-concept.
 ___
 
 
