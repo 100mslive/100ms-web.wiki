@@ -1,5 +1,5 @@
 # Netlify
-deploying 100ms-web to [Netlify](https://www.netlify.com/) is straightforward and same as deploying any project to Netlify. There are two ways to deploy to Netlify
+Deploying 100ms-web to [Netlify](https://www.netlify.com/) is straightforward and same as deploying any project to Netlify. There are two ways to deploy to Netlify
 
 #### Deploying your repo via Git(Recommended)
 If you had forked 100ms-web and have customized it, it is highly likely you are using git. If you did, You can directly deploy to Netlify. Netlify supports github, gitlabs and bitbucket. Netlify has great documentation on how to do it.
