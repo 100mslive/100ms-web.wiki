@@ -3,15 +3,15 @@ Deploying 100ms-web to [Netlify](https://www.netlify.com/) is straightforward an
 
 - Deploying via Git (Recommended)
 
-If you had forked 100ms-web and have customized it, it is highly likely you are using git. If you did, You can directly deploy to Netlify. Netlify supports github, gitlabs and bitbucket. Netlify has great documentation on how to do it.
-* [A Step-by-Step Guide: Deploying on Netlify
+  If you had forked 100ms-web and have customized it, it is highly likely you are using git. If you did, You can directly deploy to Netlify. Netlify supports github, gitlabs and bitbucket. Netlify has great documentation on how to do it.
+  * [A Step-by-Step Guide: Deploying on Netlify
 ](https://www.netlify.com/blog/2016/09/29/a-step-by-step-guide-deploying-on-netlify/)
-* [Netlify Tutorial –Deploying from Git(Video)](https://youtu.be/4h8B080Mv4U)
+  * [Netlify Tutorial –Deploying from Git(Video)](https://youtu.be/4h8B080Mv4U)
 
 - Deploying the Files Directly
 
-If you want to directly upload your files, Netlify provides a very easy drag & drop interface for it.
-* [Netlify Tutorial – Drag and drop deploys on Netlify
+  If you want to directly upload your files, Netlify provides a very easy drag & drop interface for it.
+  * [Netlify Tutorial – Drag and drop deploys on Netlify
 (Video)](https://youtu.be/etZ9HSUoTPU)
 
 ___
